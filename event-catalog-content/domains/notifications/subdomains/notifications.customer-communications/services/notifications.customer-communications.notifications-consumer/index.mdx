@@ -3,7 +3,7 @@ id: "notifications.customer-communications.notifications-consumer"
 name: "Notifications Consumer"
 summary: "Transforms business outcomes into customer-facing notifications and delivery\
   \ results"
-version: "0.2.0"
+version: "0.3.0"
 specifications:
 - type: "asyncapi"
   path: "https://github.com/arcadia-editions/notifications-consumer-api/raw/release/asyncapi-all/v0.2.0/asyncapi.yml"
@@ -20,7 +20,7 @@ receives:
 - id: "payments.payment-processing.payments-processing.payment-captured-event-v1"
 entities:
 - id: "notifications.customer-communications.notifications-consumer.notification"
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 ## OverviewTransforms business outcomes into customer-facing notifications and delivery results<NodeGraph />## Message Flow
 
@@ -90,6 +90,10 @@ The service is also not a general-purpose marketing platform. Its focus is purpo
 By giving customer communications a dedicated business capability, Notifications Consumer helps Arcadia Editions provide timely and consistent information when it matters most. Customers benefit from messages that acknowledge significant changes or confirmations, while teams gain a clear view of whether communication efforts have achieved their intended result.
 
 The service makes communication outcomes visible and manageable without binding the business model to a specific delivery mechanism. This supports dependable customer care, clearer operational oversight, and an adaptable foundation for future communication needs. Its catalog preserves the stable language of customer notification as channels, policies, and technical artifacts evolve.
+2026-12-05
+
+- added natural-language &#x60;rules&#x60; blocks (&#x60;@invariant&#x60;s and policies) to &#x60;domain-model.zdl&#x60;, ported from the modulith model (&#x60;arcadia-editions-modulith-api&#x60; &#x60;release/service-all/v0.11.0&#x60;); contracts unchanged
+
 2026-05-21
 
 - added &#x60;README.md&#x60; describing Notifications Consumer as a bounded context
